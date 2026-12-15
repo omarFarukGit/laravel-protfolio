@@ -8,3 +8,10 @@ class Project extends Model
 {
     //
 }
+
+
+// php artisan make:model Project -m
+
+// php artisan migrate
+
+// php artisan tinker
