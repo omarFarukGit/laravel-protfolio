@@ -16,14 +16,14 @@
                     @endif --}}
                     <h3 class="text-lg font-semibold">{{ $project['title'] }}</h3>
                     <p class="mt-2 leading-7 text-stone-600">{{ $project['description'] }}</p>
-                    <div class="mt-4 flex gap-4 text-sm font-semibold">
+                    {{-- <div class="mt-4 flex gap-4 text-sm font-semibold">
                         @if ($project['github_url'])
                             <a href="{{ $project['github_url'] }}" target="_blank" class="text-indigo-600 hover:text-indigo-800">GitHub</a>
                         @endif
                         @if ($project['live_url'])
                             <a href="{{ $project['live_url'] }}" target="_blank" class="text-indigo-600 hover:text-indigo-800">Live</a>
                         @endif
-                    </div>
+                    </div> --}}
                 </article>
             @endforeach
         </div>
