@@ -26,6 +26,11 @@ $projects=Project::all();
     return view('home',['name'=>'John Doe','projects'=>$projects]);
 });
 
+Route::redirect('/home','/');
+
+Route::get('/about/{name}',function($name){
+    return view('about',['name'=>$name]);
+});
 
 // Route::resource('admin/projects',ProjectController::class);
 Route::resource('admin/projects',ProjectController::class)->except(['show']);
