@@ -37,4 +37,5 @@ Route::get('/about/{name}',function($name){
 Route::resource('admin/projects',ProjectController::class)->except(['show']);
 
 Route::get('/users',[UserController::class,'index']);
+Route::view('/about','about',['name'=>'John Doe']);
 
