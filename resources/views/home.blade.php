@@ -1,4 +1,5 @@
 <x-layout>
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
     <section>
         <p class="text-sm font-semibold uppercase tracking-widest text-indigo-600">Developer Portfolio</p>
         <h1 class="mt-4 text-5xl font-bold tracking-tight sm:text-6xl">Hi, I am {{ $name }}</h1>
